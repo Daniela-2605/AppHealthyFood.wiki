@@ -99,5 +99,6 @@ HU15: Como usuario, quiero que el diseño sea similar en todas las pantallas par
 7. Mockups de la App:
 
 Link al Prototipo: https://www.figma.com/proto/rVylRUzy8NIQSrZ3eZJWEv/Healthy-Food?node-id=0-1&t=cZQQNhJGcUmkv2Ec-1
+
 Link al diseño: https://www.figma.com/design/rVylRUzy8NIQSrZ3eZJWEv/Healthy-Food?node-id=0-1&m=dev&t=IVD15fHUQxJ7kHsK-1
 
